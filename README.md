@@ -1,6 +1,8 @@
 ## Air Quality Data Management Project: PM10 in Lombardy (2024-2025)
 Data Management 2025/26 - MsC in Data Science (Unimib)
 
+GRADE: 30
+
 This Data Management project focuses on the correlation between meteorological variables and PM10 concentrations in the provinces of Milan and Sondrio, in the first quarters of the years 2024 and 2025.
 
 ---
