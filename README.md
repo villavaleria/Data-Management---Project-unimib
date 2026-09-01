@@ -2,6 +2,8 @@
 
 This Data Management project focuses on the correlation between meteorological variables and PM10 concentrations in the provinces of Milan and Sondrio, in the first quarters of the years 2024 and 2025.
 
+Data Management course 2025/26 - MsC in Data Science (Unimib)
+
 ---
 
 ## Requirements
@@ -33,9 +35,9 @@ Follow these steps to replicate the analysis:
 * 4: How does vertical spatial granularity (altitude) influence PM10 concentration patterns compared to horizontal geographic distribution?
 
 ## Authors
-* Margni Dolores, ID: 946883
-* Rubini Asia, ID: 882663
-* Villa Valeria, ID: 895029
+* Margni Dolores
+* Rubini Asia
+* Villa Valeria
 
 
 
